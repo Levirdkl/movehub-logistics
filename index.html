@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoveHub Logistics | One Hub. Complete Logistics.</title>
+  <meta name="description" content="MoveHub Logistics brings warehousing, inventory management, order fulfilment and distribution together for businesses across Sri Lanka." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f766e',
+            'teal-light': '#2dd4bf',
+            secondary: '#f8fafc',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-900 antialiased font-sans">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 h-16">
+    <div class="max-w-6xl mx-auto px-6 flex h-full items-center justify-between gap-4">
+      <a href="#" class="flex flex-col leading-none" aria-label="MoveHub Logistics home">
+        <span class="text-xl font-extrabold tracking-tight text-slate-900">MOVE<span class="text-primary">HUB</span><span class="text-primary">.</span></span>
+        <span class="text-[10px] font-semibold tracking-[0.22em] text-slate-500 mt-0.5">LOGISTICS</span>
+      </a>
+      <nav aria-label="Main navigation" class="hidden md:flex gap-8 text-sm font-medium text-slate-600">
+        <a class="hover:text-primary transition" href="#about">About us</a>
+        <a class="hover:text-primary transition" href="#services">Our services</a>
+        <a class="hover:text-primary transition" href="#approach">Our approach</a>
+        <a class="hover:text-primary transition" href="#customers">Who we serve</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative bg-slate-950 text-white overflow-hidden">
+      <img
+        class="absolute inset-0 w-full h-full object-cover opacity-35"
+        src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80"
+        alt="Warehouse with organised pallet storage"
+      />
+      <div class="relative max-w-6xl mx-auto px-6 py-24 md:py-32">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-light mb-4">Your connected logistics partner</p>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
+          MoveHub Logistics
+          <span class="block text-teal-light mt-2">One hub.<br />Complete logistics.</span>
+        </h1>
+        <p class="mt-6 text-slate-200 max-w-xl text-base md:text-lg leading-relaxed">
+          Warehousing, inventory, fulfilment and distribution.<br class="hidden md:block" />
+          All connected. All with one professional partner.
+        </p>
+        <div class="flex flex-wrap gap-3 mt-8">
+          <a href="#services" class="inline-flex items-center gap-2 bg-primary hover:bg-teal-800 text-white font-semibold px-6 py-3 rounded-md transition text-sm">
+            Explore our services <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#about" class="inline-flex items-center gap-2 border border-white/30 hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-md transition text-sm">
+            Meet MoveHub <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+        <p class="mt-10 flex items-center text-xs text-slate-300">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 mr-1.5 text-teal-light"></i>
+          Colombo, Sri Lanka <span class="mx-3 text-slate-500">/</span> Business-to-business logistics
+        </p>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="bg-secondary border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-6 flex flex-wrap items-center justify-between gap-6 py-6">
+        <p class="text-xs font-semibold text-slate-500">ONE PARTNER. EVERY STEP OF YOUR SUPPLY CHAIN.</p>
+        <div class="flex flex-wrap gap-6 md:gap-10 text-xs font-semibold text-slate-800">
+          <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-primary"></i>Warehousing</span>
+          <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-primary"></i>Inventory</span>
+          <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-primary"></i>Fulfilment</span>
+          <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-primary"></i>Distribution</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <section id="services" class="max-w-6xl mx-auto px-6 py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-10">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary mb-2">01 / Our services</p>
+          <h2 class="text-3xl font-bold tracking-tight">Every move. Connected.</h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-sm">From the first goods received to the last order dispatched, we bring your logistics together.</p>
+      </div>
+      <div class="grid md:grid-cols-3 sm:grid-cols-2 gap-4">
+        <article class="border border-slate-200 rounded-lg p-6 hover:border-primary/40 transition">
+          <div class="flex justify-between items-center"><i data-lucide="warehouse" class="w-6 h-6 text-primary"></i><span class="text-xs text-slate-400">01</span></div>
+          <h3 class="text-base font-bold mt-6 mb-3">Warehousing &amp; storage</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">Secure, organised storage that keeps your business inventory in the right place.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-6 hover:border-primary/40 transition">
+          <div class="flex justify-between items-center"><i data-lucide="boxes" class="w-6 h-6 text-primary"></i><span class="text-xs text-slate-400">02</span></div>
+          <h3 class="text-base font-bold mt-6 mb-3">Inventory management</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">Stock monitoring, inventory control and clear reporting for better decisions.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-6 hover:border-primary/40 transition">
+          <div class="flex justify-between items-center"><i data-lucide="package-check" class="w-6 h-6 text-primary"></i><span class="text-xs text-slate-400">03</span></div>
+          <h3 class="text-base font-bold mt-6 mb-3">Order fulfilment</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">From receiving and picking to packing, labelling and preparing every order.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-6 hover:border-primary/40 transition">
+          <div class="flex justify-between items-center"><i data-lucide="truck" class="w-6 h-6 text-primary"></i><span class="text-xs text-slate-400">04</span></div>
+          <h3 class="text-base font-bold mt-6 mb-3">Distribution services</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">Coordinated delivery to wholesalers, retailers and business destinations.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-6 hover:border-primary/40 transition">
+          <div class="flex justify-between items-center"><i data-lucide="route" class="w-6 h-6 text-primary"></i><span class="text-xs text-slate-400">05</span></div>
+          <h3 class="text-base font-bold mt-6 mb-3">Transportation management</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">Vehicle sourcing, cargo movement and transport coordination, connected.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-6 hover:border-primary/40 transition">
+          <div class="flex justify-between items-center"><i data-lucide="tags" class="w-6 h-6 text-primary"></i><span class="text-xs text-slate-400">06</span></div>
+          <h3 class="text-base font-bold mt-6 mb-3">Value-added logistics</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">Repackaging, labelling, product bundling and returns management.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-secondary py-20">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 md:gap-24">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary mb-2">02 / Who we are</p>
+          <h2 class="text-3xl font-bold tracking-tight">A single partner.<br />A clearer supply chain.</h2>
+          <p class="text-sm text-slate-600 leading-relaxed mt-6">MoveHub Logistics is a third-party logistics (3PL) company providing integrated supply-chain solutions to businesses across Sri Lanka.</p>
+          <p class="text-sm text-slate-600 leading-relaxed mt-4">We bring essential logistics activities under one professional partner, with organised warehouse operations, technology-driven inventory processes and dependable distribution coordination.</p>
+          <a href="#approach" class="inline-flex gap-2 items-center text-primary text-sm font-semibold mt-6 hover:underline">
+            The way we work <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+        <div class="grid grid-cols-2 gap-x-8 gap-y-9 content-center">
+          <div class="border-t border-slate-200 pt-5"><i data-lucide="shield-check" class="w-5 h-5 text-primary mb-4"></i><h3 class="font-bold text-sm mb-2">Reliability</h3><p class="text-slate-600 text-xs leading-relaxed">Care, consistency and accountability in every move.</p></div>
+          <div class="border-t border-slate-200 pt-5"><i data-lucide="shield-check" class="w-5 h-5 text-primary mb-4"></i><h3 class="font-bold text-sm mb-2">Efficiency</h3><p class="text-slate-600 text-xs leading-relaxed">Organised processes. Less complexity. Fewer avoidable delays.</p></div>
+          <div class="border-t border-slate-200 pt-5"><i data-lucide="shield-check" class="w-5 h-5 text-primary mb-4"></i><h3 class="font-bold text-sm mb-2">Innovation</h3><p class="text-slate-600 text-xs leading-relaxed">Practical technology that supports smarter decisions.</p></div>
+          <div class="border-t border-slate-200 pt-5"><i data-lucide="shield-check" class="w-5 h-5 text-primary mb-4"></i><h3 class="font-bold text-sm mb-2">Customer focus</h3><p class="text-slate-600 text-xs leading-relaxed">Service built around the needs of your business.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section id="approach" class="max-w-6xl mx-auto px-6 py-20">
+      <p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary mb-2">03 / How we operate</p>
+      <div class="flex flex-col md:flex-row justify-between gap-6 mb-10">
+        <h2 class="text-3xl font-bold tracking-tight">From arrival to delivery.</h2>
+        <p class="text-sm text-slate-600 max-w-sm">One connected workflow, with clear processes and consistent communication at every stage.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-6 gap-6">
+        <div class="border-t-2 border-primary pt-4"><div class="flex justify-between items-center"><span class="text-xs font-bold text-primary">01</span><i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i></div><h3 class="font-bold text-sm mt-5 mb-2">Receive</h3><p class="text-slate-600 text-xs">Accept goods and record incoming stock.</p></div>
+        <div class="border-t-2 border-primary pt-4"><div class="flex justify-between items-center"><span class="text-xs font-bold text-primary">02</span><i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i></div><h3 class="font-bold text-sm mt-5 mb-2">Store</h3><p class="text-slate-600 text-xs">Place goods in organised, secure storage.</p></div>
+        <div class="border-t-2 border-primary pt-4"><div class="flex justify-between items-center"><span class="text-xs font-bold text-primary">03</span><i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i></div><h3 class="font-bold text-sm mt-5 mb-2">Control</h3><p class="text-slate-600 text-xs">Monitor stock and maintain inventory records.</p></div>
+        <div class="border-t-2 border-primary pt-4"><div class="flex justify-between items-center"><span class="text-xs font-bold text-primary">04</span><i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i></div><h3 class="font-bold text-sm mt-5 mb-2">Fulfil</h3><p class="text-slate-600 text-xs">Pick, pack and prepare customer orders.</p></div>
+        <div class="border-t-2 border-primary pt-4"><div class="flex justify-between items-center"><span class="text-xs font-bold text-primary">05</span><i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i></div><h3 class="font-bold text-sm mt-5 mb-2">Dispatch</h3><p class="text-slate-600 text-xs">Coordinate transport to each destination.</p></div>
+        <div class="border-t-2 border-primary pt-4"><div class="flex justify-between items-center"><span class="text-xs font-bold text-primary">06</span></div><h3 class="font-bold text-sm mt-5 mb-2">Report</h3><p class="text-slate-600 text-xs">Share stock updates and operational information.</p></div>
+      </div>
+    </section>
+
+    <!-- Customers -->
+    <section id="customers" class="bg-secondary py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary mb-2">04 / Who we serve</p>
+        <h2 class="text-3xl font-bold tracking-tight">Built around your business.</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-x-10 gap-y-6 mt-9">
+          <div class="flex items-center gap-3 text-sm font-semibold border-b border-slate-200 pb-5"><i data-lucide="globe" class="w-5 h-5 text-primary shrink-0"></i>Importers &amp; exporters</div>
+          <div class="flex items-center gap-3 text-sm font-semibold border-b border-slate-200 pb-5"><i data-lucide="factory" class="w-5 h-5 text-primary shrink-0"></i>Manufacturers</div>
+          <div class="flex items-center gap-3 text-sm font-semibold border-b border-slate-200 pb-5"><i data-lucide="boxes" class="w-5 h-5 text-primary shrink-0"></i>Wholesalers &amp; distributors</div>
+          <div class="flex items-center gap-3 text-sm font-semibold border-b border-slate-200 pb-5"><i data-lucide="shopping-bag" class="w-5 h-5 text-primary shrink-0"></i>Retail businesses</div>
+          <div class="flex items-center gap-3 text-sm font-semibold border-b border-slate-200 pb-5"><i data-lucide="package-check" class="w-5 h-5 text-primary shrink-0"></i>E-commerce companies</div>
+          <div class="flex items-center gap-3 text-sm font-semibold border-b border-slate-200 pb-5"><i data-lucide="building-2" class="w-5 h-5 text-primary shrink-0"></i>Commercial enterprises</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 md:gap-24">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Our vision</p>
+        <h2 class="text-2xl font-bold mt-4 mb-4">A long-term view.</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">To become a leading and trusted third-party logistics provider in Sri Lanka, recognised for efficient, reliable and technology-driven warehousing and distribution solutions, with a long-term presence in international markets.</p>
+      </div>
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Our mission</p>
+        <h2 class="text-2xl font-bold mt-4 mb-4">Simpler logistics. Stronger businesses.</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">To simplify business logistics through integrated warehousing, inventory management, order fulfilment and distribution — helping businesses reduce operational complexity, improve supply-chain efficiency and deliver products reliably.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <div class="flex flex-wrap justify-between gap-8 items-start">
+        <div>
+          <a href="#" class="flex flex-col leading-none">
+            <span class="text-xl font-extrabold tracking-tight text-white">MOVE<span class="text-teal-light">HUB</span><span class="text-teal-light">.</span></span>
+            <span class="text-[10px] font-semibold tracking-[0.22em] text-slate-400 mt-0.5">LOGISTICS</span>
+          </a>
+          <p class="text-sm text-slate-400 mt-5">One hub. Complete logistics.</p>
+        </div>
+        <div class="text-sm">
+          <p class="flex gap-2 items-center"><i data-lucide="map-pin" class="w-4 h-4 text-teal-light"></i>Colombo, Sri Lanka</p>
+          <p class="text-slate-400 text-xs mt-3">Serving businesses across Sri Lanka</p>
+        </div>
+        <a href="#" class="flex items-center gap-2 text-xs text-slate-400 hover:text-white transition">
+          Back to top <i data-lucide="chevron-up" class="w-4 h-4"></i>
+        </a>
+      </div>
+      <div class="border-t border-white/15 mt-10 pt-6 flex flex-wrap justify-between gap-3 text-[11px] text-slate-400">
+        <p>© 2026 MoveHub Logistics</p>
+        <p>Virtual company profile · Academic project</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>lucide.createIcons();</script>
+</body>
+</html>
